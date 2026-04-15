@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 const About = () => {
     return (
         <div className="about-container">
@@ -20,7 +18,7 @@ const About = () => {
                         my skills and knowledge.</p>
                 </div>
                 <div className="about-img">
-                    <Image src='/images/about.jpeg' className="profile-img" width={300} height={500} />
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=JoeAbout" className="profile-img" alt="About Joe" />
                 </div>
             </div>
         </div>

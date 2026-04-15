@@ -1,10 +1,8 @@
 
-import Image from "next/image";
-
 const Hero = () => {
     return (
         <div className="hero-container">
-            <Image src='/images/profile.jpeg' className="profile-img" width={300} height={300} alt="Joe's personal headshot" />
+            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Joe" className="profile-img" alt="Joe's personal headshot" />
             <div className="hero-text">
                 <h1>Hey, I'm Joe 👋</h1>
                 <p>
@@ -18,7 +16,7 @@ const Hero = () => {
                         target="_blank"
                         rel="noopener noreferrer"
                     >
-                        <i className="fa-brands fa-twitter"></i>
+                        <i className="fa-brands fa-x-twitter"></i>
                     </a>
                     <a
                         href="https://github.com/olawanlejoel"

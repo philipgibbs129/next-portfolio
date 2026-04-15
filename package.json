@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "dev:no-turbopack": "next dev --no-turbopack 2>nul || next dev",
+    "dev:no-turbopack": "next dev --webpack",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
